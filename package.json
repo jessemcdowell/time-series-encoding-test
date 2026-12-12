@@ -20,6 +20,6 @@
     "compression": "^1.8.2",
     "express": "^5.2.1",
     "express-msgpack": "^6.0.0",
-    "protobufjs": "^8.6.6"
+    "protobufjs": "^8.8.0"
   }
 }
